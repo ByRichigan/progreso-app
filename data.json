@@ -164,6 +164,11 @@
       "date": "2026-12-15",
       "value": 100,
       "flag": "SPNC"
+    },
+    {
+      "date": "2026-12-18",
+      "value": 99.5,
+      "flag": "SPNC"
     }
   ],
   "sessions": [
